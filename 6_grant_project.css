@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+.logo{
+    width: 100px;
+}
+.logo img{
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.pin ol{
+    display: flex;
+    list-style-type: none;
+    gap: 5px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    align-items: center;
+    padding: 10px 0px 30px 0px;
+    margin-bottom: 80px;
+}
+
+.content {
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    max-width: 12000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mlogo {
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    max-width: 12000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.table{
+    padding: 100px;
+    margin-left: 300px;
+    background-color: gray;
+}
+
+table{
+    border: 3px solid black;
+    border-collapse: collapse;
+}
+
+caption{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: blueviolet;
+}
+
+td{
+    border: 1px solid black;
+    padding: 20px;  
+    background-color: violet;
+}
+
+th{
+    border: 1px solid black;
+    padding: 15px;
+    background-color: violet;
+}
+
+.CONTACT{
+    padding: 200px;
+    margin-left:100px;
+    width: 80%;
+    height: 100%;
+}
+
+h1{
+    font-size: 60px;
+    color: blueviolet;
+    background-color: gray;
+}
+
+.dialogue{
+    font-size: 60px;
+}
+
+footer{
+    font-size: 40px;
+    color: blueviolet;
+    border: 3px solid gray ;
+    background-color: gray;
+}
+ 
+p{
+    font-size: 20px;
+}
+
+p br{
+    font-size: 20px;
+}
+
+article{
+    background-color: blueviolet;
+}
